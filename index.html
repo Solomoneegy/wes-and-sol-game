@@ -12,6 +12,14 @@ main{max-width:1100px;margin:auto;padding:0 16px 44px}.tools{display:flex;gap:10
 h2{margin:26px 0 12px;font-size:1.5rem}.sub{color:var(--muted);margin-top:-7px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.game{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid #304365;border-radius:17px;padding:17px;display:flex;flex-direction:column;min-height:185px}.game .emoji{font-size:2rem}.game h3{margin:7px 0 3px;font-size:1.15rem}.game p{margin:0 0 14px;color:var(--muted);font-size:.92rem;flex:1}.tag{font-size:.75rem;color:#b8ffe9;background:#123d3a;border-radius:6px;padding:3px 7px;display:inline-block;align-self:flex-start;margin-bottom:7px}.game a,.biglink{display:inline-block;text-align:center;text-decoration:none;color:white;background:linear-gradient(90deg,#7054f6,#4b8bff);padding:10px 13px;border-radius:10px;font-weight:700}.game a:hover,.biglink:hover{filter:brightness(1.12)}
 .panel{background:var(--panel);border:1px solid #304365;border-radius:17px;padding:18px;margin-top:24px}.panel p{color:var(--muted)}.steps{padding-left:22px;color:#dbe4fa}.steps li{margin:6px 0}.note{font-size:.88rem;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:18px}
 .hidden{display:none!important}
+
+/* In-page game player */
+.player{position:fixed;inset:0;z-index:9999;background:rgba(4,8,20,.96);display:none;flex-direction:column;padding:12px;gap:10px}
+.player.open{display:flex}.playerbar{display:flex;align-items:center;gap:12px;justify-content:space-between;max-width:1200px;width:100%;margin:0 auto}
+.playerbar strong{font-size:1.1rem}.playeractions{display:flex;gap:8px}.player button,.player a{border:1px solid #53658d;background:#202d4d;color:white;border-radius:10px;padding:9px 13px;font:inherit;text-decoration:none;cursor:pointer}
+.player iframe{width:min(1200px,100%);height:100%;flex:1;margin:0 auto;border:1px solid #354568;border-radius:14px;background:#05070c}
+.playerhint{max-width:1200px;width:100%;margin:0 auto;color:#c1cbe0;font-size:.85rem}
+.game a{cursor:pointer}
 </style>
 </head>
 <body>
@@ -58,6 +66,49 @@ h2{margin:26px 0 12px;font-size:1.5rem}.sub{color:var(--muted);margin-top:-7px}.
       <a href="https://runxr.app/controller-games" target="_blank" rel="noopener">Browse controller games ↗</a>
     </article>
 
+    <article class="game" data-tags="arcade racing" data-name="Snow Rider 3D sled snow snowboard winter">
+      <div class="emoji">❄️</div><span class="tag">Arcade • Endless runner</span>
+      <h3>Snow Rider 3D</h3><p>Race down a snowy hill on a sled, dodge obstacles, and collect gifts. Works in a browser.</p>
+      <a href="https://www.crazygames.com/game/snow-rider-3d" target="_blank" rel="noopener">Play Snow Rider 3D ↗</a>
+    </article>
+    <article class="game" data-tags="arcade music" data-name="Geometry Dash Lite rhythm platformer">
+      <div class="emoji">🔺</div><span class="tag">Rhythm • Platformer</span>
+      <h3>Geometry Dash Lite</h3><p>Jump and fly through rhythm-based obstacle courses. This is an unofficial browser version, not the official RobTop app.</p>
+      <a href="https://geometry100.com/" target="_blank" rel="noopener">Play browser version ↗</a>
+    </article>
+
+    <article class="game" data-tags="arcade" data-name="Slope neon ball endless runner">
+      <div class="emoji">🟢</div><span class="tag">Arcade • Endless runner</span>
+      <h3>Slope</h3><p>Steer a fast-moving ball down a neon track and try not to fall off.</p>
+      <a href="https://www.y8.com/games/slope" target="_blank" rel="noopener">Play Slope ↗</a>
+    </article>
+    <article class="game" data-tags="arcade" data-name="Stickman Hook swinging physics">
+      <div class="emoji">🪝</div><span class="tag">Arcade • Skill</span>
+      <h3>Stickman Hook</h3><p>Swing from hook to hook and make it through each level.</p>
+      <a href="https://www.crazygames.com/game/stickman-hook" target="_blank" rel="noopener">Play Stickman Hook ↗</a>
+    </article>
+    <article class="game" data-tags="racing arcade" data-name="Drive Mad car physics driving">
+      <div class="emoji">🚙</div><span class="tag">Driving • Physics</span>
+      <h3>Drive Mad</h3><p>Balance your car over tricky tracks and try to reach the finish.</p>
+      <a href="https://www.crazygames.com/game/drive-mad" target="_blank" rel="noopener">Play Drive Mad ↗</a>
+    </article>
+    <article class="game" data-tags="puzzle" data-name="Tetris classic blocks puzzle">
+      <div class="emoji">🧩</div><span class="tag">Puzzle • Classic</span>
+      <h3>Tetris</h3><p>Fit falling blocks together to complete lines. This link goes to the official Tetris website.</p>
+      <a href="https://play.tetris.com/games/" target="_blank" rel="noopener">Play Tetris ↗</a>
+    </article>
+    <article class="game" data-tags="arcade puzzle" data-name="Dig Out of Prison digging escape puzzle">
+      <div class="emoji">⛏️</div><span class="tag">Puzzle • Adventure</span>
+      <h3>Dig Out of Prison</h3><p>Dig tunnels, find items, and plan your way through this prison escape puzzle game.</p>
+      <a href="https://www.crazygames.com/game/dig-out-of-prison" target="_blank" rel="noopener">Play Dig Out of Prison ↗</a>
+    </article>
+
+    <article class="game" data-tags="arcade racing" data-name="Dune Dash desert sled runner">
+      <div class="emoji">🏜️</div><span class="tag">Arcade • Endless runner</span>
+      <h3>Dune Dash</h3><p>Ride a little sand sled over rolling desert dunes. Tap to jump and hold to crouch.</p>
+      <a href="https://bokorgames.itch.io/dune-dash" target="_blank" rel="noopener">Play Dune Dash ↗</a>
+    </article>
+
     <article class="game" data-tags="controller arcade" data-name="Eaglercraft 1.9.4 minecraft browser multiplayer survival">
       <div class="emoji">⛏️</div><span class="tag">Minecraft • Community port</span>
       <h3>Eaglercraft 1.9.4</h3><p>A browser-based Minecraft 1.9.4 community port. Open the launcher, select the 1.9.4 client and a build, then press Play. Multiplayer is reported by the port community, but you must join a compatible server; it is not guaranteed to work with every server.</p>
@@ -86,12 +137,41 @@ h2{margin:26px 0 12px;font-size:1.5rem}.sub{color:var(--muted);margin-top:-7px}.
     <p>Browse a larger list of browser games with controller support. Check each game's controls before playing.</p>
     <a class="biglink" href="https://playgroundarcade.com/news/browser-games-with-controller-support/" target="_blank" rel="noopener">Find more controller games ↗</a>
   </section>
-  <footer>Wes&Sol game • Have fun and play fair ✨</footer>
+  
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Game player">
+  <div class="playerbar">
+    <strong id="playerTitle">Wes&Sol game</strong>
+    <div class="playeractions">
+      <a id="openExternal" href="#" target="_blank" rel="noopener">Open separately ↗</a>
+      <button id="closePlayer" type="button">✕ Close</button>
+    </div>
+  </div>
+  <iframe id="gameFrame" title="Game" src="about:blank" allow="fullscreen; autoplay; gamepad; clipboard-read; clipboard-write" allowfullscreen></iframe>
+  <p class="playerhint">If the game does not load here, its website may block embedding. Try “Open separately” or choose another game.</p>
+</div>
+\n  <footer>Wes&Sol game • Have fun and play fair ✨</footer>
 </main>
 <script>
 const search=document.getElementById('search'), cards=[...document.querySelectorAll('.game')], buttons=[...document.querySelectorAll('#filters button')];
 let filter='all';
 function update(){const q=search.value.trim().toLowerCase();cards.forEach(c=>{const tags=c.dataset.tags.split(' ');const matchFilter=filter==='all'||tags.includes(filter)|| (filter==='controller'&&tags.includes('controller'));const matchText=(c.dataset.name+' '+c.innerText).toLowerCase().includes(q);c.classList.toggle('hidden',!(matchFilter&&matchText));});}
 buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update();}));search.addEventListener('input',update);
-</script>
+
+const player=document.getElementById('player'), frame=document.getElementById('gameFrame');
+const playerTitle=document.getElementById('playerTitle'), openExternal=document.getElementById('openExternal');
+function closeGame(){player.classList.remove('open');frame.src='about:blank';}
+document.querySelectorAll('.game a').forEach(link=>{
+  link.addEventListener('click',event=>{
+    event.preventDefault();
+    const url=link.href;
+    playerTitle.textContent=link.closest('.game').querySelector('h3')?.textContent||'Wes&Sol game';
+    openExternal.href=url;
+    frame.src=url;
+    player.classList.add('open');
+  });
+});
+document.getElementById('closePlayer').addEventListener('click',closeGame);
+player.addEventListener('click',event=>{if(event.target===player)closeGame();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeGame();});
+\n</script>
 </body></html>
